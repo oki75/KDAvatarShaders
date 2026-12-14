@@ -11,7 +11,7 @@ KINAKODOUHU avatar shader
 - Built-in Render Pipeline (BRP)
 - Node-based development with AmplifyShaderEditer
 
-[ShaderUpdates]([https://kinakodouhu.notion.site/Shader-Updates-d270ddd48582408791ac30c490c8e845](https://kinakodouhu.notion.site/Shader-Updates-d270ddd48582408791ac30c490c8e845))
+[ShaderUpdates](https://kinakodouhu.notion.site/Shader-Updates-d270ddd48582408791ac30c490c8e845)
 
 　 
 ## Shader Downlaod
